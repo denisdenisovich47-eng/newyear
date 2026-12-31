@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#dceaf7">
+<title>С Новым годом, мамочка! · Для Инны Филипович</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="landscape" aria-hidden="true"></div>
+<canvas id="weather" aria-hidden="true"></canvas>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <path id="spark" d="M12 0Q13.3 10.8 22 12Q13.3 13.2 12 24Q10.7 13.2 2 12Q10.7 10.8 12 0" fill="currentColor"/>
+  <g id="sprig" fill="currentColor">
+   <path d="M0 17Q47 15 90 16V17Q30 16.7 0 17M44 16Q56 17 73 6Q64 15 44 16M50 17Q65 17 78 26Q64 19 50 17"/>
+   <path d="M71 8Q78 -1 86 2Q81 8 71 8 M65 11Q69 3 73 2Q71 9 65 11 M52 15Q54 9 63 8Q60 13 52 15 M70 16Q78 10 83 11Q81 15 70 16 M71 18Q78 17 85 24Q79 25 71 18 M65 21Q69 28 77 30Q75 26 65 21 M53 18Q59 18 63 25Q56 24 53 18 M31 16Q39 10 46 12Q42 16 31 16 M34 17Q43 17 48 21Q41 22 34 17"/>
+   <circle cx="88" cy="9" r="1.8"/><circle cx="90" cy="22" r="1.6"/><circle cx="49" cy="9" r="1.5"/>
+   <use href="#spark" transform="translate(92 6) scale(.85)"/>
+  </g>
+ </defs>
+</svg>
+<audio id="melody" src="assets/melody.mp3" loop preload="none"></audio>
+<button class="music" type="button" aria-label="Включить музыку" aria-pressed="false" title="Включить музыку">
+ <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M10 19.5V7l13-3v12.5M10 10l13-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+ <ellipse cx="6.5" cy="20" rx="4.4" ry="3.2" transform="rotate(-20 6.5 20)"/><ellipse cx="19.5" cy="17" rx="4.4" ry="3.2" transform="rotate(-20 19.5 17)"/></svg>
+ <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+</button>
+<main>
+ <section id="cover" class="ts-playbill" aria-labelledby="title">
+  <div class="year"><svg viewBox="0 0 114 32" aria-hidden="true"><use href="#sprig"/></svg>2027<svg viewBox="0 0 114 32" aria-hidden="true"><use href="#sprig"/></svg></div>
+  <h1 id="title">С Новым <span>годом!</span></h1>
+  <p class="dedication">Моей любимой маме<br><strong>Инне Филипович</strong></p>
+  <button class="ts-button" id="open" type="button" aria-haspopup="dialog">
+   <svg viewBox="0 0 28 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round"><rect x="1.5" y="3.5" width="25" height="17" rx="2.5"/><path d="M2 5l12 9L26 5M2.5 19.5l8-8m15 8-8-8"/><path d="M14 10C10 5 5.6 11 14 16C22.4 11 18 5 14 10Z" fill="currentColor" stroke="#ad1930" stroke-width="1"/></svg>
+   Открыть письмо
+  </button>
+ </section>
+ <section id="ending" hidden aria-labelledby="result">
+  <button id="star" type="button" aria-label="Запустить салют"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#spark"/></svg></button>
+  <h2 id="result" tabindex="-1">Пусть сбудется!</h2>
+  <p>А я загадаю, чтобы ты всегда<br>была счастлива, мама.</p>
+  <button type="button" class="ts-button" id="again">К открытке</button>
+ </section>
+</main>
+<dialog id="letter" aria-labelledby="greeting">
+ <article>
+  <button class="close" aria-label="Закрыть письмо" type="button" autofocus><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <svg class="heart" viewBox="0 0 148 32" aria-hidden="true" fill="currentColor"><use href="#sprig" transform="translate(0 8) scale(.5)"/><use href="#sprig" transform="translate(148 8) scale(-.5 .5)"/><path fill="#a51f32" d="M74 27C48 11 69 -1 74 11C79 -1 100 11 74 27"/></svg>
+  <h2 id="greeting">Мамочка, родная!</h2>
+  <div class="memory">
+   <button type="button" id="snapshot" aria-haspopup="dialog" aria-label="Посмотреть наше фото целиком">
+    <img src="assets/family.jpg" alt="Мы с мамой сидим рядом на скамейке">
+    <span>Мы с тобой</span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg>
+   </button>
+   <div class="message">
+  <p>В детстве казалось, что новогоднее волшебство приходит само. А теперь я понимаю, сколько в&nbsp;нём было твоей любви.</p>
+  <p>Спасибо тебе за это чудо, за твои объятия и&nbsp;за&nbsp;то, что мне до сих пор становится спокойнее, стоит только услышать твой голос.</p>
+  <p>В новом году я желаю тебе здоровья и&nbsp;побольше времени для себя. А нам с&nbsp;тобой — долгих вечеров за чаем, когда можно болтать обо всём на свете и&nbsp;смеяться до слёз.</p>
+   </div>
+  </div>
+  <p class="signature">С Новым годом, мама!<br>Я очень тебя люблю!</p>
+  <button id="wish" class="ts-button" type="button"><svg viewBox="0 0 30 30" aria-hidden="true"><use href="#spark" y="4"/><use href="#spark" transform="translate(19 0) scale(.46)"/><use href="#spark" transform="translate(21 18) scale(.35)"/></svg>Загадать желание</button>
+ </article>
+</dialog>
+<dialog id="portrait" aria-label="Мы с мамой">
+ <button class="close" type="button" aria-label="Вернуться к письму" autofocus><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</dialog>
+<script src="card.js"></script>
+</body>
+</html>
